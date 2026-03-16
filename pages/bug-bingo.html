@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bug Bingo | Tanubhav Juneja</title>
+    <meta name="description" content="Bug Bingo - A gamified bug tracking application for development teams">
+    
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Styles -->
+    <link rel="stylesheet" href="../assets/css/styles.css">
+    
+    <style>
+        .project-detail {
+            padding: 120px 0 60px;
+            min-height: 100vh;
+        }
+        
+        .project-header {
+            text-align: center;
+            margin-bottom: 60px;
+        }
+        
+        .project-header h1 {
+            font-size: 3rem;
+            color: var(--accent-primary);
+            margin-bottom: 20px;
+        }
+        
+        .project-meta {
+            display: flex;
+            justify-content: center;
+            gap: 30px;
+            flex-wrap: wrap;
+            margin-bottom: 30px;
+        }
+        
+        .project-meta a {
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+            padding: 12px 24px;
+            background: var(--bg-secondary);
+            border: 1px solid var(--border-color);
+            border-radius: 8px;
+            color: var(--text-primary);
+            transition: all 0.3s ease;
+        }
+        
+        .project-meta a:hover {
+            border-color: var(--accent-primary);
+            color: var(--accent-primary);
+            transform: translateY(-2px);
+        }
+        
+        .project-content-wrapper {
+            max-width: 900px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: 1fr 300px;
+            gap: 60px;
+        }
+        
+        .project-main h2 {
+            color: var(--accent-secondary);
+            margin: 40px 0 20px;
+            font-size: 1.5rem;
+        }
+        
+        .project-main p {
+            color: var(--text-secondary);
+            line-height: 1.8;
+        }
+        
+        .project-main ul {
+            list-style: none;
+            margin: 20px 0;
+        }
+        
+        .project-main li {
+            color: var(--text-secondary);
+            padding: 8px 0;
+            padding-left: 20px;
+            position: relative;
+        }
+        
+        .project-main li::before {
+            content: '>';
+            position: absolute;
+            left: 0;
+            color: var(--accent-primary);
+        }
+        
+        .project-sidebar h3 {
+            color: var(--text-primary);
+            margin-bottom: 20px;
+            font-size: 1.1rem;
+        }
+        
+        .tech-stack {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+            margin-bottom: 30px;
+        }
+        
+        .tech-item {
+            background: var(--bg-tertiary);
+            padding: 6px 12px;
+            border-radius: 4px;
+            font-size: 0.85rem;
+            color: var(--accent-secondary);
+        }
+        
+        .project-image-large {
+            width: 100%;
+            border-radius: 8px;
+            border: 1px solid var(--border-color);
+            margin: 30px 0;
+        }
+        
+        .back-link {
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+            color: var(--text-secondary);
+            margin-bottom: 40px;
+            transition: color 0.3s ease;
+        }
+        
+        .back-link:hover {
+            color: var(--accent-primary);
+        }
+        
+        @media (max-width: 768px) {
+            .project-content-wrapper {
+                grid-template-columns: 1fr;
+                gap: 30px;
+            }
+            
+            .project-header h1 {
+                font-size: 2rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Navigation -->
+    <header class="header">
+        <nav class="nav container">
+            <a href="../index.html" class="nav-logo">
+                <span class="logo-text">&lt;TJ/&gt;</span>
+            </a>
+            
+            <div class="nav-menu" id="nav-menu">
+                <ul class="nav-list">
+                    <li class="nav-item">
+                        <a href="../index.html#home" class="nav-link">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="../index.html#about" class="nav-link">About</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="../index.html#projects" class="nav-link">Projects</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="../index.html#contact" class="nav-link">Contact</a>
+                    </li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+
+    <main class="project-detail">
+        <div class="container">
+            <a href="../index.html#projects" class="back-link">
+                <i class="fas fa-arrow-left"></i> Back to Projects
+            </a>
+            
+            <div class="project-header">
+                <h1>Bug Bingo</h1>
+                <div class="project-meta">
+                    <a href="https://github.com/tanubhavjuneja/Bug-Bingo" target="_blank" rel="noopener noreferrer">
+                        <i class="fab fa-github"></i> View Source
+                    </a>
+                    <a href="https://bug-bingo.vercel.app" target="_blank" rel="noopener noreferrer">
+                        <i class="fas fa-external-link-alt"></i> Live Demo
+                    </a>
+                </div>
+            </div>
+            
+            <div class="project-content-wrapper">
+                <div class="project-main">
+                    <h2>Overview</h2>
+                    <p>
+                        Bug Bingo is a gamified bug tracking application designed to make bug hunting more engaging 
+                        for development teams. It combines traditional bug tracking functionality with gamification 
+                        elements to encourage collaboration and make the debugging process more enjoyable.
+                    </p>
+                    
+                    <h2>Key Features</h2>
+                    <ul>
+                        <li><strong>Bug Tracking:</strong> Full-featured bug tracking system with status management</li>
+                        <li><strong>Game Board:</strong> Visual bingo-style board for tracking bug progress</li>
+                        <li><strong>Team Collaboration:</strong> Multi-user support with role-based permissions</li>
+                        <li><strong>Achievement System:</strong> Rewards and badges for bug-hunting milestones</li>
+                        <li><strong>Analytics:</strong> Insights into bug patterns and team performance</li>
+                        <li><strong>Integration:</strong> API support for integration with other development tools</li>
+                    </ul>
+                    
+                    <h2>Technical Architecture</h2>
+                    <p>
+                        The application features a Python backend for business logic and data management, combined 
+                        with a modern JavaScript frontend for an interactive user experience. The system uses a 
+                        responsive design that works across desktop and mobile devices.
+                    </p>
+                    
+                    <h2>Development Challenges</h2>
+                    <p>
+                        One of the main challenges was designing a gamification system that motivates developers 
+                        without encouraging them to game the system. The solution involved implementing a balanced 
+                        scoring algorithm that rewards quality bug reports and collaborative problem-solving.
+                    </p>
+                    
+                    <img src="../assets/images/bug-bingo.png" alt="Bug Bingo Screenshot" class="project-image-large" onerror="this.src='https://via.placeholder.com/800x400?text=Bug+Bingo'">
+                </div>
+                
+                <div class="project-sidebar">
+                    <h3>Tech Stack</h3>
+                    <div class="tech-stack">
+                        <span class="tech-item">Python</span>
+                        <span class="tech-item">JavaScript</span>
+                        <span class="tech-item">CSS</span>
+                        <span class="tech-item">HTML</span>
+                    </div>
+                    
+                    <h3>Project Links</h3>
+                    <div class="tech-stack">
+                        <a href="https://github.com/tanubhavjuneja/Bug-Bingo" target="_blank" rel="noopener noreferrer" class="tech-item" style="text-decoration: none;">
+                            <i class="fab fa-github"></i> GitHub
+                        </a>
+                        <a href="https://bug-bingo.vercel.app" target="_blank" rel="noopener noreferrer" class="tech-item" style="text-decoration: none;">
+                            <i class="fas fa-external-link-alt"></i> Live Demo
+                        </a>
+                    </div>
+                    
+                    <h3>Project Type</h3>
+                    <p style="color: var(--text-secondary);">Web Application</p>
+                    
+                    <h3>Development Period</h3>
+                    <p style="color: var(--text-secondary);">2024</p>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <p class="footer-text">
+                    Designed & Built by Tanubhav Juneja
+                </p>
+                <p class="footer-copyright">
+                    &copy; 2024 Tanubhav Juneja. All rights reserved.
+                </p>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>

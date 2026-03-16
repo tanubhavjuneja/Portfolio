@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tanubhav Juneja | Portfolio</title>
+    <meta name="description" content="Portfolio of Tanubhav Juneja - Developer, Security Enthusiast, Builder">
+    
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome for icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Styles -->
+    <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <header class="header">
+        <nav class="nav container">
+            <a href="#" class="nav-logo">
+                <span class="logo-text">&lt;TJ/&gt;</span>
+            </a>
+            
+            <div class="nav-menu" id="nav-menu">
+                <ul class="nav-list">
+                    <li class="nav-item">
+                        <a href="#home" class="nav-link active">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#about" class="nav-link">About</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#projects" class="nav-link">Projects</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#contact" class="nav-link">Contact</a>
+                    </li>
+                </ul>
+                
+                <div class="nav-close" id="nav-close">
+                    <i class="fas fa-times"></i>
+                </div>
+            </div>
+            
+            <div class="nav-toggle" id="nav-toggle">
+                <i class="fas fa-bars"></i>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section class="hero section" id="home">
+            <div class="hero-container container">
+                <div class="hero-content">
+                    <div class="hero-greeting">
+                        <span class="greeting-line">// Hello, I'm</span>
+                    </div>
+                    <h1 class="hero-title">
+                        <span class="highlight">Tanubhav</span> Juneja
+                    </h1>
+                    <p class="hero-subtitle">
+                        Developer | Security Enthusiast | Builder
+                    </p>
+                    <p class="hero-description">
+                        I create software solutions that solve real-world problems, from cybersecurity tools to web applications.
+                    </p>
+                    <div class="hero-buttons">
+                        <a href="#projects" class="btn btn-primary">
+                            <i class="fas fa-code"></i> View Projects
+                        </a>
+                        <a href="#contact" class="btn btn-secondary">
+                            <i class="fas fa-envelope"></i> Get In Touch
+                        </a>
+                    </div>
+                </div>
+                <div class="hero-visual">
+                    <div class="terminal-window">
+                        <div class="terminal-header">
+                            <div class="terminal-buttons">
+                                <span class="terminal-btn terminal-close"></span>
+                                <span class="terminal-btn terminal-minimize"></span>
+                                <span class="terminal-btn terminal-maximize"></span>
+                            </div>
+                            <span class="terminal-title">portfolio@dev:~</span>
+                        </div>
+                        <div class="terminal-body">
+                            <p><span class="terminal-prompt">$</span> whoami</p>
+                            <p class="terminal-output">tanubhavjuneja</p>
+                            <p><span class="terminal-prompt">$</span> skills</p>
+                            <p class="terminal-output">["Python", "TypeScript", "Security", "Web Dev"]</p>
+                            <p><span class="terminal-prompt">$</span> <span class="cursor">_</span></p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section class="about section" id="about">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">
+                        <span class="section-number">01.</span> About Me
+                    </h2>
+                    <div class="section-line"></div>
+                </div>
+                
+                <div class="about-content">
+                    <div class="about-text">
+                        <p>
+                            I'm a passionate developer with a strong interest in cybersecurity and building practical software solutions.
+                            My journey in programming started with curiosity about how things work, and has evolved into a dedication
+                            to creating tools that make a difference.
+                        </p>
+                        <p>
+                            I specialize in Python for backend development and automation, and TypeScript for modern web applications.
+                            My projects range from cybersecurity tools like file shredders and SIEM systems to interactive web applications.
+                        </p>
+                        <p>
+                            When I'm not coding, you'll find me exploring new technologies, contributing to open-source projects,
+                            or diving deep into security research.
+                        </p>
+                        
+                        <div class="skills-grid">
+                            <div class="skill-category">
+                                <h4><i class="fas fa-code"></i> Languages</h4>
+                                <ul>
+                                    <li>Python</li>
+                                    <li>TypeScript</li>
+                                    <li>JavaScript</li>
+                                    <li>HTML/CSS</li>
+                                </ul>
+                            </div>
+                            <div class="skill-category">
+                                <h4><i class="fas fa-tools"></i> Tools & Frameworks</h4>
+                                <ul>
+                                    <li>Electron</li>
+                                    <li>Flask</li>
+                                    <li>PyQt6</li>
+                                    <li>Vite</li>
+                                </ul>
+                            </div>
+                            <div class="skill-category">
+                                <h4><i class="fas fa-shield-alt"></i> Security</h4>
+                                <ul>
+                                    <li>Cryptography</li>
+                                    <li>SIEM</li>
+                                    <li>Malware Analysis</li>
+                                    <li>Network Security</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section class="projects section" id="projects">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">
+                        <span class="section-number">02.</span> Featured Projects
+                    </h2>
+                    <div class="section-line"></div>
+                </div>
+                
+                <div class="projects-grid" id="projects-grid">
+                    <!-- Projects will be rendered by TypeScript -->
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section class="contact section" id="contact">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">
+                        <span class="section-number">03.</span> Get In Touch
+                    </h2>
+                    <div class="section-line"></div>
+                </div>
+                
+                <div class="contact-content">
+                    <div class="contact-text">
+                        <p>
+                            I'm currently open to new opportunities and collaborations. Whether you have a question,
+                            a project idea, or just want to say hi, feel free to reach out!
+                        </p>
+                        <p>
+                            I'll do my best to get back to you as soon as possible.
+                        </p>
+                    </div>
+                    
+                    <div class="contact-links">
+                        <a href="https://github.com/tanubhavjuneja" class="contact-link" target="_blank" rel="noopener noreferrer">
+                            <i class="fab fa-github"></i>
+                            <span>GitHub</span>
+                        </a>
+                        <a href="https://www.linkedin.com/in/tanubhav-juneja-119211244" class="contact-link" target="_blank" rel="noopener noreferrer">
+                            <i class="fab fa-linkedin"></i>
+                            <span>LinkedIn</span>
+                        </a>
+                        <a href="mailto:tanubhavjuneja@example.com" class="contact-link">
+                            <i class="fas fa-envelope"></i>
+                            <span>Email</span>
+                        </a>
+                        <a href="https://instagram.com/tanubhavjuneja" class="contact-link" target="_blank" rel="noopener noreferrer">
+                            <i class="fab fa-instagram"></i>
+                            <span>Instagram</span>
+                        </a>
+                    </div>
+                    
+                    <a href="mailto:tanubhavjuneja@example.com" class="btn btn-primary btn-large">
+                        <i class="fas fa-paper-plane"></i> Send Message
+                    </a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <p class="footer-text">
+                    Designed & Built by Tanubhav Juneja
+                </p>
+                <p class="footer-copyright">
+                    &copy; 2024 Tanubhav Juneja. All rights reserved.
+                </p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Project Modal -->
+    <div class="modal" id="project-modal">
+        <div class="modal-content">
+            <button class="modal-close" id="modal-close">
+                <i class="fas fa-times"></i>
+            </button>
+            <div class="modal-body">
+                <div class="modal-image-container">
+                    <img id="modal-image" src="" alt="">
+                </div>
+                <div class="modal-info">
+                    <h3 id="modal-title"></h3>
+                    <p id="modal-description"></p>
+                    <div id="modal-tech" class="modal-tech"></div>
+                    <div id="modal-links" class="modal-links"></div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Scripts -->
+    <script src="assets/js/index.js"></script>
+</body>
+</html>

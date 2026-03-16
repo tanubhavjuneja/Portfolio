@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FreeKhana | Tanubhav Juneja</title>
+    <meta name="description" content="FreeKhana - A comprehensive cybersecurity suite with SIEM tools and ML-based attack detection">
+    
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Styles -->
+    <link rel="stylesheet" href="../assets/css/styles.css">
+    
+    <style>
+        .project-detail {
+            padding: 120px 0 60px;
+            min-height: 100vh;
+        }
+        
+        .project-header {
+            text-align: center;
+            margin-bottom: 60px;
+        }
+        
+        .project-header h1 {
+            font-size: 3rem;
+            color: var(--accent-primary);
+            margin-bottom: 20px;
+        }
+        
+        .project-meta {
+            display: flex;
+            justify-content: center;
+            gap: 30px;
+            flex-wrap: wrap;
+            margin-bottom: 30px;
+        }
+        
+        .project-meta a {
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+            padding: 12px 24px;
+            background: var(--bg-secondary);
+            border: 1px solid var(--border-color);
+            border-radius: 8px;
+            color: var(--text-primary);
+            transition: all 0.3s ease;
+        }
+        
+        .project-meta a:hover {
+            border-color: var(--accent-primary);
+            color: var(--accent-primary);
+            transform: translateY(-2px);
+        }
+        
+        .project-content-wrapper {
+            max-width: 900px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: 1fr 300px;
+            gap: 60px;
+        }
+        
+        .project-main h2 {
+            color: var(--accent-secondary);
+            margin: 40px 0 20px;
+            font-size: 1.5rem;
+        }
+        
+        .project-main p {
+            color: var(--text-secondary);
+            line-height: 1.8;
+        }
+        
+        .project-main ul {
+            list-style: none;
+            margin: 20px 0;
+        }
+        
+        .project-main li {
+            color: var(--text-secondary);
+            padding: 8px 0;
+            padding-left: 20px;
+            position: relative;
+        }
+        
+        .project-main li::before {
+            content: '>';
+            position: absolute;
+            left: 0;
+            color: var(--accent-primary);
+        }
+        
+        .project-sidebar h3 {
+            color: var(--text-primary);
+            margin-bottom: 20px;
+            font-size: 1.1rem;
+        }
+        
+        .tech-stack {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+            margin-bottom: 30px;
+        }
+        
+        .tech-item {
+            background: var(--bg-tertiary);
+            padding: 6px 12px;
+            border-radius: 4px;
+            font-size: 0.85rem;
+            color: var(--accent-secondary);
+        }
+        
+        .project-image-large {
+            width: 100%;
+            border-radius: 8px;
+            border: 1px solid var(--border-color);
+            margin: 30px 0;
+        }
+        
+        .back-link {
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+            color: var(--text-secondary);
+            margin-bottom: 40px;
+            transition: color 0.3s ease;
+        }
+        
+        .back-link:hover {
+            color: var(--accent-primary);
+        }
+        
+        @media (max-width: 768px) {
+            .project-content-wrapper {
+                grid-template-columns: 1fr;
+                gap: 30px;
+            }
+            
+            .project-header h1 {
+                font-size: 2rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Navigation -->
+    <header class="header">
+        <nav class="nav container">
+            <a href="../index.html" class="nav-logo">
+                <span class="logo-text">&lt;TJ/&gt;</span>
+            </a>
+            
+            <div class="nav-menu" id="nav-menu">
+                <ul class="nav-list">
+                    <li class="nav-item">
+                        <a href="../index.html#home" class="nav-link">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="../index.html#about" class="nav-link">About</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="../index.html#projects" class="nav-link">Projects</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="../index.html#contact" class="nav-link">Contact</a>
+                    </li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+
+    <main class="project-detail">
+        <div class="container">
+            <a href="../index.html#projects" class="back-link">
+                <i class="fas fa-arrow-left"></i> Back to Projects
+            </a>
+            
+            <div class="project-header">
+                <h1>FreeKhana</h1>
+                <div class="project-meta">
+                    <a href="https://github.com/tanubhavjuneja/FreeKhana" target="_blank" rel="noopener noreferrer">
+                        <i class="fab fa-github"></i> View Source
+                    </a>
+                </div>
+            </div>
+            
+            <div class="project-content-wrapper">
+                <div class="project-main">
+                    <h2>Overview</h2>
+                    <p>
+                        FreeKhana is a comprehensive cybersecurity suite designed for security analysts and researchers. 
+                        It combines multiple security tools into a unified platform, including SIEM capabilities, 
+                        ML-based attack detection, and security analysis tools.
+                    </p>
+                    
+                    <h2>Key Features</h2>
+                    <ul>
+                        <li>Security Information and Event Management (SIEM)</li>
+                        <li>Machine Learning-based attack detection</li>
+                        <li>Log analysis and visualization</li>
+                        <li>Real-time threat monitoring</li>
+                        <li>Automated security alerts</li>
+                        <li>Custom rule creation and management</li>
+                    </ul>
+                    
+                    <h2>Technical Architecture</h2>
+                    <p>
+                        The platform is built with a Python backend for data processing and analysis, combined with 
+                        a TypeScript/React frontend for the user interface. The system uses various ML models for 
+                        anomaly detection and pattern recognition in security logs.
+                    </p>
+                    
+                    <h2>Modules</h2>
+                    <p>
+                        FreeKhana consists of several interconnected modules:
+                    </p>
+                    <ul>
+                        <li><strong>SIEM Tool:</strong> Centralized log collection and analysis</li>
+                        <li><strong>ML Attack Detection:</strong> AI-powered threat detection</li>
+                        <li><strong>SIEM GUI:</strong> Web-based dashboard for monitoring</li>
+                        <li><strong>Remote Training:</strong> Model training and deployment system</li>
+                    </ul>
+                    
+                    <img src="../assets/images/freekhana.png" alt="FreeKhana Screenshot" class="project-image-large" onerror="this.src='https://via.placeholder.com/800x400?text=FreeKhana'">
+                </div>
+                
+                <div class="project-sidebar">
+                    <h3>Tech Stack</h3>
+                    <div class="tech-stack">
+                        <span class="tech-item">Python</span>
+                        <span class="tech-item">TypeScript</span>
+                        <span class="tech-item">HTML</span>
+                        <span class="tech-item">CSS</span>
+                    </div>
+                    
+                    <h3>Project Links</h3>
+                    <div class="tech-stack">
+                        <a href="https://github.com/tanubhavjuneja/FreeKhana" target="_blank" rel="noopener noreferrer" class="tech-item" style="text-decoration: none;">
+                            <i class="fab fa-github"></i> GitHub
+                        </a>
+                    </div>
+                    
+                    <h3>Project Type</h3>
+                    <p style="color: var(--text-secondary);">Security Suite</p>
+                    
+                    <h3>Development Period</h3>
+                    <p style="color: var(--text-secondary);">2024 - Present</p>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <p class="footer-text">
+                    Designed & Built by Tanubhav Juneja
+                </p>
+                <p class="footer-copyright">
+                    &copy; 2024 Tanubhav Juneja. All rights reserved.
+                </p>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
