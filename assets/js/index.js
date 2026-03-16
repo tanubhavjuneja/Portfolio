@@ -128,12 +128,6 @@ function setupSmoothScrolling() {
         });
     });
 }
-function toggleMobileMenu() {
-    const nav = document.querySelector('.nav-links');
-    if (nav) {
-        nav.classList.toggle('active');
-    }
-}
 if (typeof document !== 'undefined') {
     console.log('Document readyState:', document.readyState);
     if (document.readyState === 'loading') {

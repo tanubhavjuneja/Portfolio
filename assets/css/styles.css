@@ -223,84 +223,14 @@ a:hover {
     font-size: 1rem;
 }
 
-/* Header & Navigation */
-.header {
-    position: fixed;
-    top: 0;
-    left: 0;
-    width: 100%;
-    background-color: rgba(13, 17, 23, 0.95);
-    backdrop-filter: blur(10px);
-    z-index: 1000;
-    border-bottom: 1px solid var(--border-color);
-}
 
-.nav {
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    height: 70px;
-}
-
-.nav-logo {
-    font-family: var(--font-mono);
-    font-size: 1.25rem;
-    font-weight: 700;
-}
-
-.logo-text {
-    color: var(--accent-primary);
-}
-
-.nav-list {
-    display: flex;
-    list-style: none;
-    gap: var(--spacing-xl);
-}
-
-.nav-link {
-    font-family: var(--font-mono);
-    font-size: 0.9rem;
-    color: var(--text-secondary);
-    position: relative;
-    padding: var(--spacing-sm) 0;
-}
-
-.nav-link::after {
-    content: '';
-    position: absolute;
-    bottom: 0;
-    left: 0;
-    width: 0;
-    height: 2px;
-    background-color: var(--accent-primary);
-    transition: width var(--transition-normal);
-}
-
-.nav-link:hover,
-.nav-link.active {
-    color: var(--accent-primary);
-}
-
-.nav-link:hover::after,
-.nav-link.active::after {
-    width: 100%;
-}
-
-.nav-toggle,
-.nav-close {
-    display: none;
-    font-size: 1.5rem;
-    cursor: pointer;
-    color: var(--text-primary);
-}
 
 /* Hero Section */
 .hero {
     min-height: 100vh;
     display: flex;
     align-items: center;
-    padding-top: 70px;
+    padding-top: 0;
 }
 
 .hero-container {
@@ -750,32 +680,6 @@ a:hover {
 
 /* Responsive Design */
 @media screen and (max-width: 768px) {
-    .nav-menu {
-        position: fixed;
-        top: 0;
-        right: -100%;
-        width: 80%;
-        max-width: 300px;
-        height: 100vh;
-        background-color: var(--bg-secondary);
-        padding: var(--spacing-3xl) var(--spacing-xl);
-        transition: right var(--transition-normal);
-        z-index: 1001;
-    }
-
-    .nav-menu.active {
-        right: 0;
-    }
-
-    .nav-toggle,
-    .nav-close {
-        display: block;
-    }
-
-    .nav-list {
-        flex-direction: column;
-        gap: var(--spacing-lg);
-    }
 
     .hero-container {
         grid-template-columns: 1fr;

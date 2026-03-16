@@ -161,13 +161,7 @@ function setupSmoothScrolling(): void {
     });
 }
 
-// Mobile menu toggle
-function toggleMobileMenu(): void {
-    const nav = document.querySelector('.nav-links') as HTMLElement;
-    if (nav) {
-        nav.classList.toggle('active');
-    }
-}
+
 
 // Initialize when DOM is loaded
 if (typeof document !== 'undefined') {

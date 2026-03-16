@@ -8,7 +8,7 @@
     "watch": "tsc --watch",
     "dev": "tsc --watch",
     "test": "echo \"Error: no test specified\" && exit 1",
-    "deploy": "wrangler pages deploy ."
+    "deploy": "wrangler pages deploy . --project-name=portfolio"
   },
   "keywords": ["portfolio", "typescript", "cloudflare"],
   "author": "Tanubhav Juneja",
