@@ -66,13 +66,20 @@ const projects = [
 ];
 const projectsGrid = document.getElementById('projects-grid');
 function init() {
+    console.log('Portfolio init called');
+    console.log('projectsGrid element:', projectsGrid);
+    console.log('Projects count:', projects.length);
     renderProjects();
     setupEventListeners();
     setupSmoothScrolling();
 }
 function renderProjects() {
-    if (!projectsGrid)
+    console.log('renderProjects called');
+    if (!projectsGrid) {
+        console.log('projectsGrid not found!');
         return;
+    }
+    console.log('projectsGrid found, rendering...');
     const sortedProjects = [...projects].sort((a, b) => a.order - b.order);
     projectsGrid.innerHTML = sortedProjects.map(project => `
         <a href="${project.page}" class="project-card-link">
