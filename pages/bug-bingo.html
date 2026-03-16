@@ -12,11 +12,19 @@
         * { margin: 0; padding: 0; box-sizing: border-box; }
         body { font-family: 'Inter', sans-serif; background: var(--bg); color: var(--text); line-height: 1.6; }
         .container { max-width: 900px; margin: 0 auto; padding: 0 20px; }
-        header { background: var(--bg-card); border-bottom: 1px solid var(--border); padding: 15px 0; }
-        .header-content { display: flex; justify-content: space-between; align-items: center; }
-        .logo { font-family: 'JetBrains Mono', monospace; font-size: 1.25rem; font-weight: 600; color: var(--primary); text-decoration: none; }
-        .back-link { color: var(--text-light); text-decoration: none; display: flex; align-items: center; gap: 8px; }
-        .back-link:hover { color: var(--primary); }
+        .back-link {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            color: var(--text-light);
+            text-decoration: none;
+            margin-bottom: 20px;
+            transition: color 0.2s;
+        }
+
+        .back-link:hover {
+            color: var(--primary);
+        }
         .project-detail { padding: 40px 0 80px; }
         .project-header { margin-bottom: 40px; }
         .project-header h1 { font-size: 2.5rem; font-weight: 700; margin-bottom: 15px; }
@@ -45,16 +53,12 @@
     </style>
 </head>
 <body>
-    <header>
-        <div class="container">
-            <div class="header-content">
-                <a href="../index.html" class="logo">&lt;TJ/&gt;</a>
-                <a href="../index.html#projects" class="back-link">
-                    <i class="fas fa-arrow-left"></i> Back to Projects
-                </a>
-            </div>
-        </div>
-    </header>
+    
+    <div class="container" style="padding-top: 20px;">
+        <a href="../index.html#projects" class="back-link">
+            <i class="fas fa-arrow-left"></i> Back to Projects
+        </a>
+    </div>
     <main class="project-detail">
         <div class="container">
             <div class="project-header">
@@ -63,6 +67,9 @@
                 <div class="project-links">
                     <a href="https://github.com/tanubhavjuneja/Bug-Bingo" class="btn btn-secondary" target="_blank">
                         <i class="fab fa-github"></i> View Source
+                    </a>
+                    <a href="https://bug-bingo.vercel.app" class="btn btn-primary" target="_blank">
+                        <i class="fas fa-external-link-alt"></i> Play Now
                     </a>
                 </div>
             </div>

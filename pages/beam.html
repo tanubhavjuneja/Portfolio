@@ -46,32 +46,13 @@
             padding: 0 20px;
         }
 
-        header {
-            background: var(--bg-card);
-            border-bottom: 1px solid var(--border);
-            padding: 15px 0;
-        }
-
-        .header-content {
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-        }
-
-        .logo {
-            font-family: 'JetBrains Mono', monospace;
-            font-size: 1.25rem;
-            font-weight: 600;
-            color: var(--primary);
-            text-decoration: none;
-        }
-
         .back-link {
-            color: var(--text-light);
-            text-decoration: none;
-            display: flex;
+            display: inline-flex;
             align-items: center;
             gap: 8px;
+            color: var(--text-light);
+            text-decoration: none;
+            margin-bottom: 20px;
             transition: color 0.2s;
         }
 
@@ -256,17 +237,17 @@
     </style>
 </head>
 <body>
-    <header>
-        <div class="container">
-            <div class="header-content">
-                <a href="../index.html" class="logo">&lt;TJ/&gt;</a>
-                <a href="../index.html#projects" class="back-link">
-                    <i class="fas fa-arrow-left"></i> Back to Projects
-                </a>
-            </div>
-        </div>
-    </header>
+    <div class="container" style="padding-top: 20px;">
+        <a href="../index.html#projects" class="back-link">
+            <i class="fas fa-arrow-left"></i> Back to Projects
+        </a>
+    </div>
 
+    <div class="container" style="padding-top: 20px;">
+        <a href="../index.html#projects" class="back-link">
+            <i class="fas fa-arrow-left"></i> Back to Projects
+        </a>
+    </div>
     <main class="project-detail">
         <div class="container">
             <div class="project-header">
