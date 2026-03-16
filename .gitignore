@@ -1,8 +1,8 @@
 # Dependencies
 node_modules/
 
-# TypeScript build output
-assets/js/
+# TypeScript source maps
+*.js.map
 
 # Environment variables
 .env
