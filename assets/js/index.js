@@ -1,3 +1,4 @@
+"use strict";
 const projects = [
     {
         id: 'beam-browser',
@@ -64,9 +65,10 @@ const projects = [
         page: 'pages/music-player.html'
     }
 ];
-const projectsGrid = document.getElementById('projects-grid');
+let projectsGrid = null;
 function init() {
     console.log('Portfolio init called');
+    projectsGrid = document.getElementById('projects-grid');
     console.log('projectsGrid element:', projectsGrid);
     console.log('Projects count:', projects.length);
     renderProjects();
@@ -77,7 +79,11 @@ function renderProjects() {
     console.log('renderProjects called');
     if (!projectsGrid) {
         console.log('projectsGrid not found!');
-        return;
+        projectsGrid = document.getElementById('projects-grid');
+        if (!projectsGrid) {
+            console.log('Still not found after retry!');
+            return;
+        }
     }
     console.log('projectsGrid found, rendering...');
     const sortedProjects = [...projects].sort((a, b) => a.order - b.order);
@@ -128,5 +134,17 @@ function toggleMobileMenu() {
         nav.classList.toggle('active');
     }
 }
-document.addEventListener('DOMContentLoaded', init);
-export { projects, init };
+if (typeof document !== 'undefined') {
+    console.log('Document readyState:', document.readyState);
+    if (document.readyState === 'loading') {
+        console.log('DOM still loading, adding event listener');
+        document.addEventListener('DOMContentLoaded', init);
+    }
+    else {
+        console.log('DOM already loaded, running init immediately');
+        init();
+    }
+}
+if (typeof window !== 'undefined') {
+    window.Portfolio = { projects, init };
+}

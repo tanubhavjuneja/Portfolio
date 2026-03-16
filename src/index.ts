@@ -82,10 +82,14 @@ const projects: Project[] = [
 ];
 
 // DOM Elements
-const projectsGrid = document.getElementById('projects-grid') as HTMLElement;
+let projectsGrid: HTMLElement | null = null;
 
 // Initialize the portfolio
 function init(): void {
+    console.log('Portfolio init called');
+    projectsGrid = document.getElementById('projects-grid');
+    console.log('projectsGrid element:', projectsGrid);
+    console.log('Projects count:', projects.length);
     renderProjects();
     setupEventListeners();
     setupSmoothScrolling();
@@ -93,7 +97,16 @@ function init(): void {
 
 // Render projects in the grid
 function renderProjects(): void {
-    if (!projectsGrid) return;
+    console.log('renderProjects called');
+    if (!projectsGrid) {
+        console.log('projectsGrid not found!');
+        projectsGrid = document.getElementById('projects-grid');
+        if (!projectsGrid) {
+            console.log('Still not found after retry!');
+            return;
+        }
+    }
+    console.log('projectsGrid found, rendering...');
 
     // Sort projects by order
     const sortedProjects = [...projects].sort((a, b) => a.order - b.order);
@@ -157,7 +170,19 @@ function toggleMobileMenu(): void {
 }
 
 // Initialize when DOM is loaded
-document.addEventListener('DOMContentLoaded', init);
+if (typeof document !== 'undefined') {
+    console.log('Document readyState:', document.readyState);
+    if (document.readyState === 'loading') {
+        console.log('DOM still loading, adding event listener');
+        document.addEventListener('DOMContentLoaded', init);
+    } else {
+        // DOM is already loaded, run init immediately
+        console.log('DOM already loaded, running init immediately');
+        init();
+    }
+}
 
-// Export for potential module usage
-export { projects, init };
+// Make available globally for non-module usage
+if (typeof window !== 'undefined') {
+    (window as any).Portfolio = { projects, init };
+}
