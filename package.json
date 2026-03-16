@@ -4,17 +4,9 @@
   "description": "Tanubhav Juneja's Portfolio Website",
   "main": "index.js",
   "scripts": {
-    "build": "tsc",
-    "watch": "tsc --watch",
-    "dev": "tsc --watch",
-    "test": "echo \"Error: no test specified\" && exit 1",
-    "deploy": "wrangler pages deploy . --project-name=portfolio"
+    "test": "echo \"Error: no test specified\" && exit 1"
   },
-  "keywords": ["portfolio", "typescript", "cloudflare"],
+  "keywords": ["portfolio", "static", "professional"],
   "author": "Tanubhav Juneja",
-  "license": "ISC",
-  "type": "commonjs",
-  "devDependencies": {
-    "typescript": "^5.9.3"
-  }
+  "license": "ISC"
 }

@@ -4,270 +4,115 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Music Player | Tanubhav Juneja</title>
-    <meta name="description" content="Music Player - A feature-rich Python music player with VLC backend">
-    
-    <!-- Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
-    
-    <!-- Font Awesome -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-    
-    <!-- Styles -->
-    <link rel="stylesheet" href="../assets/css/styles.css">
-    
     <style>
-        .project-detail {
-            padding: 120px 0 60px;
-            min-height: 100vh;
-        }
-        
-        .project-header {
-            text-align: center;
-            margin-bottom: 60px;
-        }
-        
-        .project-header h1 {
-            font-size: 3rem;
-            color: var(--accent-primary);
-            margin-bottom: 20px;
-        }
-        
-        .project-meta {
-            display: flex;
-            justify-content: center;
-            gap: 30px;
-            flex-wrap: wrap;
-            margin-bottom: 30px;
-        }
-        
-        .project-meta a {
-            display: inline-flex;
-            align-items: center;
-            gap: 10px;
-            padding: 12px 24px;
-            background: var(--bg-secondary);
-            border: 1px solid var(--border-color);
-            border-radius: 8px;
-            color: var(--text-primary);
-            transition: all 0.3s ease;
-        }
-        
-        .project-meta a:hover {
-            border-color: var(--accent-primary);
-            color: var(--accent-primary);
-            transform: translateY(-2px);
-        }
-        
-        .project-content-wrapper {
-            max-width: 900px;
-            margin: 0 auto;
-            display: grid;
-            grid-template-columns: 1fr 300px;
-            gap: 60px;
-        }
-        
-        .project-main h2 {
-            color: var(--accent-secondary);
-            margin: 40px 0 20px;
-            font-size: 1.5rem;
-        }
-        
-        .project-main p {
-            color: var(--text-secondary);
-            line-height: 1.8;
-        }
-        
-        .project-main ul {
-            list-style: none;
-            margin: 20px 0;
-        }
-        
-        .project-main li {
-            color: var(--text-secondary);
-            padding: 8px 0;
-            padding-left: 20px;
-            position: relative;
-        }
-        
-        .project-main li::before {
-            content: '>';
-            position: absolute;
-            left: 0;
-            color: var(--accent-primary);
-        }
-        
-        .project-sidebar h3 {
-            color: var(--text-primary);
-            margin-bottom: 20px;
-            font-size: 1.1rem;
-        }
-        
-        .tech-stack {
-            display: flex;
-            flex-wrap: wrap;
-            gap: 10px;
-            margin-bottom: 30px;
-        }
-        
-        .tech-item {
-            background: var(--bg-tertiary);
-            padding: 6px 12px;
-            border-radius: 4px;
-            font-size: 0.85rem;
-            color: var(--accent-secondary);
-        }
-        
-        .project-image-large {
-            width: 100%;
-            border-radius: 8px;
-            border: 1px solid var(--border-color);
-            margin: 30px 0;
-        }
-        
-        .back-link {
-            display: inline-flex;
-            align-items: center;
-            gap: 10px;
-            color: var(--text-secondary);
-            margin-bottom: 40px;
-            transition: color 0.3s ease;
-        }
-        
-        .back-link:hover {
-            color: var(--accent-primary);
-        }
-        
-        @media (max-width: 768px) {
-            .project-content-wrapper {
-                grid-template-columns: 1fr;
-                gap: 30px;
-            }
-            
-            .project-header h1 {
-                font-size: 2rem;
-            }
-        }
+        :root { --primary: #2563eb; --bg: #f8fafc; --bg-card: #ffffff; --text: #1e293b; --text-light: #64748b; --border: #e2e8f0; }
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { font-family: 'Inter', sans-serif; background: var(--bg); color: var(--text); line-height: 1.6; }
+        .container { max-width: 900px; margin: 0 auto; padding: 0 20px; }
+        header { background: var(--bg-card); border-bottom: 1px solid var(--border); padding: 15px 0; }
+        .header-content { display: flex; justify-content: space-between; align-items: center; }
+        .logo { font-family: 'JetBrains Mono', monospace; font-size: 1.25rem; font-weight: 600; color: var(--primary); text-decoration: none; }
+        .back-link { color: var(--text-light); text-decoration: none; display: flex; align-items: center; gap: 8px; }
+        .back-link:hover { color: var(--primary); }
+        .project-detail { padding: 40px 0 80px; }
+        .project-header { margin-bottom: 40px; }
+        .project-header h1 { font-size: 2.5rem; font-weight: 700; margin-bottom: 15px; }
+        .project-links { display: flex; gap: 15px; margin-top: 20px; }
+        .btn { display: inline-flex; align-items: center; gap: 8px; padding: 10px 20px; border-radius: 8px; text-decoration: none; font-weight: 500; }
+        .btn-primary { background: var(--primary); color: white; }
+        .btn-secondary { background: white; color: var(--text); border: 1px solid var(--border); }
+        .project-content { display: grid; grid-template-columns: 2fr 1fr; gap: 40px; }
+        .project-main h2 { font-size: 1.25rem; font-weight: 600; margin: 30px 0 15px; }
+        .project-main p { color: var(--text-light); margin-bottom: 15px; }
+        .project-main ul { list-style: none; margin: 15px 0; }
+        .project-main li { color: var(--text-light); padding: 8px 0; padding-left: 20px; position: relative; }
+        .project-main li::before { content: '•'; position: absolute; left: 0; color: var(--primary); }
+        .project-sidebar { background: var(--bg-card); border-radius: 12px; padding: 25px; border: 1px solid var(--border); height: fit-content; position: sticky; top: 100px; }
+        .project-sidebar h3 { font-size: 1rem; font-weight: 600; margin-bottom: 15px; }
+        .tech-stack { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 25px; }
+        .tech-item { background: #e0f2fe; color: var(--primary); padding: 4px 12px; border-radius: 20px; font-size: 0.85rem; }
+        .sidebar-links { display: flex; flex-direction: column; gap: 10px; }
+        .sidebar-links a { color: var(--text-light); text-decoration: none; display: flex; align-items: center; gap: 8px; }
+        .sidebar-links a:hover { color: var(--primary); }
+        .sidebar-item { margin-bottom: 20px; }
+        .sidebar-item p { color: var(--text-light); font-size: 0.9rem; }
+        footer { background: var(--text); color: white; padding: 30px 0; text-align: center; }
+        footer p { color: #94a3b8; font-size: 0.9rem; }
+        @media (max-width: 768px) { .project-content { grid-template-columns: 1fr; } .project-sidebar { position: static; } .project-header h1 { font-size: 2rem; } }
     </style>
 </head>
 <body>
-    <!-- Navigation -->
-    <header class="header">
-        <nav class="nav container">
-            <a href="../index.html" class="nav-logo">
-                <span class="logo-text">&lt;TJ/&gt;</span>
-            </a>
-            
-            <div class="nav-menu" id="nav-menu">
-                <ul class="nav-list">
-                    <li class="nav-item">
-                        <a href="../index.html#home" class="nav-link">Home</a>
-                    </li>
-                    <li class="nav-item">
-                        <a href="../index.html#about" class="nav-link">About</a>
-                    </li>
-                    <li class="nav-item">
-                        <a href="../index.html#projects" class="nav-link">Projects</a>
-                    </li>
-                    <li class="nav-item">
-                        <a href="../index.html#contact" class="nav-link">Contact</a>
-                    </li>
-                </ul>
+    <header>
+        <div class="container">
+            <div class="header-content">
+                <a href="../index.html" class="logo">&lt;TJ/&gt;</a>
+                <a href="../index.html#projects" class="back-link">
+                    <i class="fas fa-arrow-left"></i> Back to Projects
+                </a>
             </div>
-        </nav>
+        </div>
     </header>
-
     <main class="project-detail">
         <div class="container">
-            <a href="../index.html#projects" class="back-link">
-                <i class="fas fa-arrow-left"></i> Back to Projects
-            </a>
-            
             <div class="project-header">
                 <h1>Music Player</h1>
-                <div class="project-meta">
-                    <a href="https://github.com/tanubhavjuneja/Music-Player" target="_blank" rel="noopener noreferrer">
+                <p style="color: var(--text-light);">A feature-rich Python music player with VLC backend, equalizer, and playlist management.</p>
+                <div class="project-links">
+                    <a href="https://github.com/tanubhavjuneja/Music-Player" class="btn btn-secondary" target="_blank">
                         <i class="fab fa-github"></i> View Source
                     </a>
                 </div>
             </div>
-            
-            <div class="project-content-wrapper">
+            <div class="project-content">
                 <div class="project-main">
                     <h2>Overview</h2>
-                    <p>
-                        Music Player is a feature-rich desktop application built with Python and the VLC media 
-                        player library. It provides a comprehensive music listening experience with advanced 
-                        controls and customization options.
-                    </p>
-                    
+                    <p>FreeKhana is a comprehensive cybersecurity suite designed for security analysts and researchers. It combines multiple security tools into a unified platform, including SIEM capabilities, ML-based attack detection, and security analysis tools.</p>
                     <h2>Key Features</h2>
                     <ul>
-                        <li><strong>Playback Controls:</strong> Play, pause, skip, rewind, and fast-forward</li>
-                        <li><strong>Playlist Management:</strong> Create, edit, and organize music playlists</li>
-                        <li><strong>Shuffle & Repeat:</strong> Random playback and repeat modes</li>
-                        <li><strong>Volume Control:</strong> Adjustable volume with visual feedback</li>
-                        <li><strong>Equalizer:</strong> Advanced equalizer with preamp and frequency band controls</li>
-                        <li><strong>Video Support:</strong> Can also play video files</li>
-                        <li><strong>Customizable UI:</strong> Small and fullscreen modes available</li>
+                        <li>Security Information and Event Management (SIEM)</li>
+                        <li>Machine Learning-based attack detection</li>
+                        <li>Log analysis and visualization</li>
+                        <li>Real-time threat monitoring</li>
+                        <li>Automated security alerts</li>
+                        <li>Custom rule creation and management</li>
                     </ul>
-                    
-                    <h2>Technical Details</h2>
-                    <p>
-                        The application uses the VLC media player Python bindings (python-vlc) for robust media 
-                        playback capabilities. The GUI is built with Tkinter for cross-platform compatibility, 
-                        with custom widgets for a modern look and feel. Additional libraries include Pillow for 
-                        image handling and schedule for task scheduling.
-                    </p>
-                    
-                    <h2>User Interface</h2>
-                    <p>
-                        The player features a clean, intuitive interface with visual feedback for all controls. 
-                        The equalizer window provides real-time audio adjustment capabilities, while the playlist 
-                        manager allows for easy organization of music collections.
-                    </p>
-                    
-                    <img src="../assets/images/music-player.png" alt="Music Player Screenshot" class="project-image-large" onerror="this.src='https://via.placeholder.com/800x400?text=Music+Player'">
                 </div>
-                
                 <div class="project-sidebar">
-                    <h3>Tech Stack</h3>
-                    <div class="tech-stack">
-                        <span class="tech-item">Python</span>
-                        <span class="tech-item">VLC</span>
-                        <span class="tech-item">Tkinter</span>
-                        <span class="tech-item">Pillow</span>
+                    <div class="sidebar-item">
+                        <h3>Tech Stack</h3>
+                        <div class="tech-stack">
+                            <span class="tech-item">Python</span>
+                            <span class="tech-item">TypeScript</span>
+                            <span class="tech-item">HTML</span>
+                            <span class="tech-item">CSS</span>
+                        </div>
                     </div>
-                    
-                    <h3>Project Links</h3>
-                    <div class="tech-stack">
-                        <a href="https://github.com/tanubhavjuneja/Music-Player" target="_blank" rel="noopener noreferrer" class="tech-item" style="text-decoration: none;">
-                            <i class="fab fa-github"></i> GitHub
-                        </a>
+                    <div class="sidebar-item">
+                        <h3>Project Links</h3>
+                        <div class="sidebar-links">
+                            <a href="https://github.com/tanubhavjuneja/Music-Player" target="_blank">
+                                <i class="fab fa-github"></i> GitHub Repository
+                            </a>
+                        </div>
                     </div>
-                    
-                    <h3>Project Type</h3>
-                    <p style="color: var(--text-secondary);">Desktop Application</p>
-                    
-                    <h3>Development Period</h3>
-                    <p style="color: var(--text-secondary);">June 2023</p>
+                    <div class="sidebar-item">
+                        <h3>Project Type</h3>
+                        <p>Desktop Application</p>
+                    </div>
+                    <div class="sidebar-item">
+                        <h3>Development Period</h3>
+                        <p>June 2023</p>
+                    </div>
                 </div>
             </div>
         </div>
     </main>
-
-    <!-- Footer -->
-    <footer class="footer">
+    <footer>
         <div class="container">
-            <div class="footer-content">
-                <p class="footer-text">
-                    Designed & Built by Tanubhav Juneja
-                </p>
-                <p class="footer-copyright">
-                    &copy; 2024 Tanubhav Juneja. All rights reserved.
-                </p>
-            </div>
+            <p>&copy; 2026 Tanubhav Juneja. All rights reserved.</p>
         </div>
     </footer>
 </body>
